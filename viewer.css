@@ -1,0 +1,13 @@
+html,body{margin:0;height:100%;background:#0B0B52;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:#F4FBFF}
+#stage section.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none;overflow:hidden}
+#stage section.slide.active{display:flex}
+#stage section aside{display:none}
+#hud{position:fixed;left:12px;bottom:8px;font:12px/1 'JetBrains Mono',monospace;color:#9aa0c8;z-index:5;opacity:.0;transition:opacity .2s}
+body:hover #hud{opacity:.85}
+#notes{position:fixed;left:0;right:0;bottom:0;background:rgba(11,11,82,.94);color:#fff;font:18px/1.45 'Work Sans',sans-serif;padding:16px 24px 36px;z-index:4}
+#notes[hidden]{display:none}
+body.overview #stage{transform:none!important;position:static;width:auto;height:auto;display:grid;grid-template-columns:repeat(auto-fill,384px);gap:16px;padding:16px;overflow:auto;background:#0B0B52}
+body.overview{overflow:auto}
+body.overview #stage section.slide{display:flex;position:relative;zoom:.2;cursor:pointer}
+body.overview .fragment{opacity:1!important;transform:none!important}
