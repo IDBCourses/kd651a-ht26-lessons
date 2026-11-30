@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny Rituals – Monday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="deck.css"><link rel="stylesheet" href="viewer.css">
+</head><body>
+<div id="stage">
+<section id="cover" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">EXPLORATIONS IN DESIGN AND TECHNOLOGY · WORKSHOP 4</p>
+<h1 class="hero">Tiny rituals</h1>
+<p class="lede">Basic electronics · Monday: thinking like a programmer</p>
+<aside>Welcome. Week overview, then the brief.</aside>
+</section>
+<section class="slide" id="week">
+<p class="kick">TINY RITUALS · THIS WEEK</p>
+<h2 class="title">Coming up this week</h2>
+<div class="rows">
+<p class="row">Monday — programming, setup, debugging, AI assistants</p>
+<div class="shade"><p class="shtext">Tuesday — Simon’s day</p><p class="tag">SIMON</p></div>
+<p class="row">Wednesday — electronics, inputs and outputs, choose your ritual</p>
+<p class="row">Thursday — studio day</p>
+<p class="row">Friday afternoon — act out your rituals, open exhibition</p>
+</div>
+<aside>10:00–16:00 each day, lunch 12–13. Tuesday is Simon’s session.</aside>
+</section>
+<section class="slide" id="ritual">
+<p class="kick">TINY RITUALS · RITUAL</p>
+<h2 class="title">Routine, habit, ritual</h2>
+<img class="wide" src="assets/bfb48f853da96f767c5db62d5fd97f29.png" alt="Sketch: a checklist for routine (gets it done), a looping arrow for habit (runs on autopilot), and a lit candle for ritual (gives a moment meaning)">
+<p class="row">Rituals mark transitions: arriving, leaving, starting, finishing, pausing, remembering</p>
+<aside>Ask: what is the difference between brushing your teeth and the first coffee of the day? Rituals involve objects, gestures and attention.</aside>
+</section>
+<section class="slide" id="brief">
+<p class="kick">TINY RITUALS · THE BRIEF</p>
+<h2 class="title">The brief: a tiny ritual</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Design and build a small interactive object that creates, supports or changes an everyday ritual</p>
+<p class="row">Modest in scale, strong in intent</p>
+<p class="row">Not a productivity tool or a habit tracker</p>
+<p class="row">At least one sensed input and one expressive output</p>
+</div>
+<img class="side" src="assets/e107ca873ba14463b84e174ae4214597.png" alt="Sketch of a person lighting a candle on a table with a match">
+</div>
+<aside>Point to the Canvas brief page.</aside>
+</section>
+<section class="slide" id="example">
+<p class="kick">TINY RITUALS · EXAMPLE</p>
+<h2 class="title">Wake up and smell the coffee</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Sniff freshly ground coffee before it is brewed</p>
+<p class="row">An e-nose smells it too</p>
+<p class="row">A 12-LED ring: 11 sensors plus one overall indicator</p>
+<p class="row">It pulses while reading, settles into today’s smell portrait, then fades</p>
+</div>
+<img class="side" src="assets/14366c37c8139f5598d33010b8c7ffc0.png" alt="Sketch of a person with eyes closed, smelling a cup of coffee">
+</div>
+<aside>The fade mirrors the fading aroma.</aside>
+</section>
+<section class="slide" id="readings">
+<p class="kick">TINY RITUALS · READINGS</p>
+<h2 class="title">Readings</h2>
+<div class="split">
+<div class="rows">
+<p class="row"><a href="https://dl.acm.org/doi/abs/10.1145/2858036.2858424">Kirk et al. (2016) Ritual Machines I &amp; II. CHI 2016</a></p>
+<p class="row"><a href="https://www.aodr.org/xml/33126/33126.pdf">Ritual of Everyday Digital Life. Archives of Design Research</a></p>
+<p class="row">Optional: Özenç &amp; Hagan (2019) Rituals for Work</p>
+</div>
+<div class="ph"><p class="phtext">PAPER COVER HERE</p></div>
+</div>
+<aside>Drop in a picture of one paper’s first page.</aside>
+</section>
+<section class="slide" id="notice">
+<p class="kick">TINY RITUALS · THIS WEEK</p>
+<h2 class="title">Start noticing rituals</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Notice the small rituals in your own day</p>
+<p class="row">Bring one to share on Wednesday morning</p>
+</div>
+<img class="side" src="assets/14366c37c8139f5598d33010b8c7ffc0.png" alt="Sketch of a person with eyes closed, smelling a cup of coffee">
+</div>
+</section>
+<section id="programmer" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">THINKING LIKE A PROGRAMMER</p>
+<h1 class="hero">Thinking like a programmer</h1>
+<p class="lede">Today is not about memorising code. It is about how programs are structured, and how to read, change and fix them.</p>
+<aside>Section opener, 10:30.</aside>
+</section>
+<section class="slide" id="write">
+<p class="kick">THINKING LIKE A PROGRAMMER · PROGRAM A HUMAN</p>
+<h2 class="title">Write a tiny ritual</h2>
+<div class="rows">
+<p class="row">Pick a ritual that takes a minute or two, that you can really do right here in the room</p>
+<p class="row">Write step-by-step instructions someone else could follow</p>
+</div>
+<p class="label">FOR EXAMPLE</p>
+<div class="chips">
+<p class="chip">Sitting down at your desk</p>
+<p class="chip">Leaving for the day</p>
+<p class="chip">Getting ready to sketch</p>
+<p class="chip">Getting dressed to leave</p>
+<p class="chip">Making coffee (one pair only)</p>
+</div>
+<aside>Pairs. About 10 min writing. Avoid make-believe: real objects, real room.</aside>
+</section>
+<section class="slide" id="act">
+<p class="kick">THINKING LIKE A PROGRAMMER · PROGRAM A HUMAN</p>
+<h2 class="title">Act it out</h2>
+<div class="rows">
+<p class="row">Swap instructions with your partner</p>
+<p class="row">Your partner does exactly what is written, here and now</p>
+<p class="row">Did it work? What did they have to guess?</p>
+</div>
+<aside>About 5 min.</aside>
+</section>
+<section class="slide" id="alien">
+<p class="kick">THINKING LIKE A PROGRAMMER · PROGRAM A HUMAN</p>
+<h2 class="title">Now act it out as an alien</h2>
+<div class="split">
+<div class="rows">
+<p class="row">You know nothing about human culture</p>
+<p class="row">Follow every word literally: no guessing, no filling gaps</p>
+<p class="row">Where did the ritual break?</p>
+</div>
+<img class="side" src="assets/5d7ae0df4e2c98b57cb35249714c6865.png" alt="Sketch of a puzzled alien with antennae and tentacles holding a cup of coffee up to its eye">
+</div>
+<aside>About 10 min. Collect what broke: missing steps, vague words, unstated conditions, repeats.</aside>
+</section>
+<section class="slide" id="ipo">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">Input, process, output</h2>
+<img class="wide" src="assets/ce0f3054bf49fc393f95f99033d2a0fa.png" alt="Sketch: three boxes joined by arrows. Input: the aroma reaches your nose. Process: pause and notice, what is it like today? Output: a slow breath, a smile.">
+<p class="row">Every interactive object senses something, makes sense of it, and responds</p>
+<aside>Map examples from the alien run onto this.</aside>
+</section>
+<section class="slide" id="functions">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">Functions</h2>
+<img class="wide" src="assets/d77e2138fd8ea9a77dccd0881526d7a4.png" alt="Sketch: a recipe card called smellTheCoffee(beans) lists: grind the beans, lift them to your nose, breathe in slowly, notice what makes the beans special. It is called in the morning with Gevalia, after lunch with Löfbergs, and on Friday with Arvid Nordquist: one recipe, different beans each time.">
+<p class="row code">smellTheCoffee("Gevalia");   // the beans go in as a parameter</p>
+<aside>A function is a named set of steps you can call whenever you need it. A parameter is what you hand it each time, so the same recipe works with different beans. Which part of your ritual repeats, and what changes from one time to the next?</aside>
+</section>
+<section class="slide" id="variables">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">Variables</h2>
+<img class="wide" src="assets/1bd4d44b683748f03226c728b8cf46de.png" alt="Cartoon: a person thinking. In the thought bubble, a box labelled ‘what to smell’ (the variable) holds the word ‘coffee’ (its value).">
+<p class="row code">int brightness = 50;   // a named box that remembers a value</p>
+<aside>What did your ritual need to remember?</aside>
+</section>
+<section class="slide" id="conditionals">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">Conditionals</h2>
+<img class="wide" src="assets/f060ec08f1a8f22809b117dd97741211.png" alt="Cartoon: a person wonders ‘Have I smelled the beans?’ Yes leads to ‘make the coffee’. No leads to ‘smell them first’, then on to making the coffee.">
+<p class="row code">if (smelled) { makeCoffee(); } else { smell(); }</p>
+<aside>Where did the alien need an if?</aside>
+</section>
+<section class="slide" id="loops">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">Loops</h2>
+<img class="wide" src="assets/5d653f1f3048d45fba9c4fb2628e0440.png" alt="Cartoon: ‘Have I got a good sense of what today’s coffee smells like?’ No leads to ‘keep smelling’, which loops back to check again. Yes leads to ‘add it to the pot’.">
+<p class="row code">while (!knowTodaysSmell) { smell(); }  addToPot();</p>
+<aside>Arduino’s loop() runs over and over, forever. A for loop repeats a set number of times, e.g. each LED on a ring.</aside>
+</section>
+<section class="slide" id="setup-loop">
+<p class="kick">THINKING LIKE A PROGRAMMER · CONCEPTS</p>
+<h2 class="title">setup() and loop()</h2>
+<img class="wide" src="assets/792dcf2e8b2aba8b5010a33e1686eba2.png" alt="Sketch of pour-over coffee: heat the water, rinse the filter, grind the beans, bracketed as setup(), runs once. An arrow leads to a circular loop(): pour a little, watch it bloom, wait, pour again, until the cup is full.">
+<p class="row">Your ritual lives in loop(): sense, decide, respond</p>
+<aside>Pour-over: the preparation happens once, then the pour–bloom–wait cycle repeats until the cup is full. Ask: in your ritual, what has to happen once, and what repeats?</aside>
+</section>
+<section class="slide" id="rewrite">
+<p class="kick">THINKING LIKE A PROGRAMMER · PROGRAM A HUMAN</p>
+<h2 class="title">Rewrite your ritual</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Rewrite your instructions using the new words:</p>
+<div class="chips inrow">
+<p class="chip">input</p>
+<p class="chip">process</p>
+<p class="chip">output</p>
+<p class="chip">functions</p>
+<p class="chip">variables</p>
+<p class="chip">conditionals</p>
+<p class="chip">loops</p>
+<p class="chip">setup() and loop()</p>
+</div>
+<p class="row">What changed? What is clearer now?</p>
+</div>
+<img class="side" src="assets/5d7ae0df4e2c98b57cb35249714c6865.png" alt="Sketch of a puzzled alien with antennae and tentacles holding a cup of coffee up to its eye">
+</div>
+<aside>A few minutes. Quick share of one or two. Ask students to mark each new word where they used it.</aside>
+</section>
+<section id="setting-up" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">SETTING UP</p>
+<h1 class="hero">Setting up</h1>
+<p class="lede">VS Code, PlatformIO and your board</p>
+<aside>11:30.</aside>
+</section>
+<section class="slide" id="install">
+<p class="kick">SETTING UP</p>
+<h2 class="title">Install and open</h2>
+<div class="rows">
+<p class="row">Follow the setup steps on Canvas: <a href="https://mau.instructure.com/courses/22865/pages/monday-thinking-like-a-programmer">Monday: Thinking Like a Programmer › Setup</a></p>
+<p class="row">Work in pairs: if you get stuck, ask your neighbour first</p>
+<p class="row">Aim to click Build before lunch</p>
+</div>
+<aside>Pair beginners with experienced students. The Canvas Monday page has the full steps: VS Code, the starter workspace, PlatformIO and the first build.</aside>
+</section>
+<section class="slide" id="lunch">
+<p class="kick">SETTING UP · BEFORE LUNCH</p>
+<h2 class="title">Let it download over lunch</h2>
+<div class="rows">
+<p class="row">Start your first build now</p>
+<p class="row">Leave your laptop plugged in, open and awake</p>
+<p class="row">The toolchain downloads while you eat</p>
+</div>
+</section>
+<section class="slide" id="board">
+<p class="kick">SETTING UP · YOUR BOARD</p>
+<h2 class="title">Which board do I have?</h2>
+<div class="rows">
+<p class="row">Our kits have two versions: Rev1 and Rev2</p>
+<p class="row">Select <span class="code">env:boardcheck</span>, upload, open the Serial Monitor</p>
+<p class="row">It tells you: use <span class="code">env:rev1</span> or <span class="code">env:rev2</span></p>
+</div>
+<aside>13:00, after lunch.</aside>
+</section>
+<section class="slide" id="tilt">
+<p class="kick">READING CODE</p>
+<h2 class="title">Tilt to colour</h2>
+<div class="rows">
+<p class="row">Open <span class="code">src/main.cpp</span></p>
+<p class="row">The IMU measures tilt</p>
+<p class="row">Tilt on each axis sets red, green and blue</p>
+<p class="row">The temperature prints every second</p>
+</div>
+<aside>Walk through together.</aside>
+</section>
+<section id="ai" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">WORKING WITH AI</p>
+<h1 class="hero">Guidelines for your AI assistant</h1>
+<p class="lede">AGENTS.md: the instructions the AI reads before it answers</p>
+<aside>14:15. Start with a bare file: show what the AI does with no instructions.</aside>
+</section>
+<section class="slide" id="together">
+<p class="kick">WORKING WITH AI · TOGETHER</p>
+<h2 class="title">Write the guidelines together</h2>
+<div class="rows">
+<p class="row">Try the AI with no instructions</p>
+<p class="row">Brainstorm what it should know about you and how it should explain</p>
+<p class="row">Compare with the provided AGENTS.md</p>
+<p class="row">Adapt it for yourself: level, board revision, wiring</p>
+</div>
+<aside>Collect ideas on the whiteboard.</aside>
+</section>
+<section class="slide" id="prompts1">
+<p class="kick">WORKING WITH AI · PROMPTING</p>
+<h2 class="title">Prompting strategies, part 1</h2>
+<div class="rows">
+<p class="row">Describe the behaviour, not the code</p>
+<p class="row">Keep your context in AGENTS.md</p>
+<p class="row">Build in small steps</p>
+<p class="row">Paste the real error</p>
+</div>
+</section>
+<section class="slide" id="prompts2">
+<p class="kick">WORKING WITH AI · PROMPTING</p>
+<h2 class="title">Prompting strategies, part 2</h2>
+<div class="rows">
+<p class="row">Ask where the knobs are</p>
+<p class="row">Ask for debug prints</p>
+<p class="row">Watch for confident mistakes</p>
+<p class="row">Start fresh when stuck</p>
+</div>
+</section>
+<section class="slide" id="improve">
+<p class="kick">WORKING WITH AI · YOUR TURN</p>
+<h2 class="title">Improve a prompt</h2>
+<div class="rows">
+<p class="row">Start with: “make an LED blink when I move”</p>
+<p class="row">Improve it using the strategies</p>
+<p class="row">Compare results with your neighbour</p>
+</div>
+<aside>Optional if time.</aside>
+</section>
+<section class="slide" id="try">
+<p class="kick">WORKING WITH AI · YOUR TURN</p>
+<h2 class="title">Try this, with your AI assistant</h2>
+<div class="rows">
+<p class="row">Only light up when tilted past a threshold</p>
+<p class="row">Swap which axis controls which colour</p>
+<p class="row">Print the tilt values to the Serial Monitor</p>
+</div>
+<p class="label">FOR EACH ONE</p>
+<div class="chips">
+<p class="chip">Plan it: input, process, output</p>
+<p class="chip">Describe the behaviour</p>
+<p class="chip">Build in small steps</p>
+<p class="chip">Ask where the knobs are</p>
+</div>
+<aside>Students plan each change on paper first, then use the prompting strategies to get the AI’s help. Encourage them to read and understand what it suggests before uploading.</aside>
+</section>
+<section class="slide" id="try-threshold">
+<p class="kick">WORKING WITH AI · YOUR TURN · 1 OF 3</p>
+<h2 class="title">Only light up past a threshold</h2>
+<div class="ipo">
+<div class="card"><h3>INPUT</h3><p class="q">What does the board sense?</p><p class="hint fragment">The tilt on each axis, from the IMU.</p></div>
+<div class="card"><h3>PROCESS</h3><p class="q">What decides whether to light up?</p><p class="hint fragment">Is the tilt bigger than my threshold? Keep the threshold in a variable.</p></div>
+<div class="card"><h3>OUTPUT</h3><p class="q">What happens then?</p><p class="hint fragment">If yes, light the LED. If not, turn it off.</p></div>
+</div>
+<div class="rows">
+<p class="row"><b>Concepts:</b> a variable for the threshold · a conditional (if / else) · loop() keeps checking</p>
+<p class="row"><b>Write it:</b> first in plain words, “if the tilt is more than ___, then ___, otherwise ___”. Then find where main.cpp sets the colour.</p>
+</div>
+<aside>Let students fill the blanks on paper before touching code. Beginners: change one line, upload, test. Ask what number makes a good threshold, and how they found out.</aside>
+</section>
+<section class="slide" id="try-threshold-steps">
+<p class="kick">WORKING WITH AI · YOUR TURN · 1 OF 3</p>
+<h2 class="title">Prompt in small steps</h2>
+<div class="steps">
+<div class="card fragment"><h3>PROMPT 1 · CHECK THE THRESHOLD</h3><p class="prompt">“When the tilt on the x axis is bigger than a threshold, print ‘past it!’ to the Serial Monitor. Keep the threshold in a variable I can change. Don’t touch the LED yet.”</p><p class="check">Then test: tilt the board and watch the Serial Monitor.</p></div>
+<div class="card fragment"><h3>PROMPT 2 · CONNECT THE LIGHT</h3><p class="prompt">“That works. Now, instead of printing, turn the LED blue when it’s past the threshold and off otherwise. Keep everything else the same.”</p><p class="check">Then test: tilt the board and watch the LED.</p></div>
+</div>
+<div class="rows">
+<p class="row fragment"><b>Not:</b> “make the LED light up past a threshold” all at once. If that fails, you can’t tell whether the decision or the light is wrong.</p>
+</div>
+<aside>Model the habit: one small, testable step per prompt, and check each before asking for the next. Ask: if the LED never lights, how would prompt 1 help you find out why?</aside>
+</section>
+<section class="slide" id="try-swap">
+<p class="kick">WORKING WITH AI · YOUR TURN · 2 OF 3</p>
+<h2 class="title">Swap which axis controls which colour</h2>
+<div class="ipo">
+<div class="card"><h3>INPUT</h3><p class="q">Which readings come in?</p><p class="hint fragment">Three tilt values: x, y and z.</p></div>
+<div class="card"><h3>PROCESS</h3><p class="q">Which reading drives which colour?</p><p class="hint fragment">Now: x → red, y → green, z → blue. Decide your new mapping.</p></div>
+<div class="card"><h3>OUTPUT</h3><p class="q">What should you see?</p><p class="hint fragment">Tilt the board each way and check the LED does what you planned.</p></div>
+</div>
+<div class="rows">
+<p class="row"><b>Concepts:</b> variables hold the readings · a function, setColour(), takes three values in order</p>
+<p class="row"><b>Write it:</b> draw your mapping as arrows first, then change the order of what goes into setColour().</p>
+</div>
+<aside>The point: the function does the same job, but what you pass in changes the result. Ask: what would happen if you passed the same value three times?</aside>
+</section>
+<section class="slide" id="try-print">
+<p class="kick">WORKING WITH AI · YOUR TURN · 3 OF 3</p>
+<h2 class="title">Print the tilt values</h2>
+<div class="ipo">
+<div class="card"><h3>INPUT</h3><p class="q">What do you want to see?</p><p class="hint fragment">The tilt readings x, y and z.</p></div>
+<div class="card"><h3>PROCESS</h3><p class="q">When, and how often?</p><p class="hint fragment">Every time round loop(), or once a second, the way the temperature does it.</p></div>
+<div class="card"><h3>OUTPUT</h3><p class="q">Where does it go?</p><p class="hint fragment">To the Serial Monitor, as text you can read.</p></div>
+</div>
+<div class="rows">
+<p class="row"><b>Concepts:</b> loop() repeats · Serial.println() is a function you call · variables hold the values</p>
+<p class="row"><b>Write it:</b> copy the pattern the temperature uses, then add your own line for the tilt.</p>
+</div>
+<aside>This leads straight into debugging: printing values is how you see what your program is really doing.</aside>
+</section>
+<section class="slide" id="challenge">
+<p class="kick">MINI CHALLENGE</p>
+<h2 class="title">React to a gesture</h2>
+<div class="rows">
+<p class="row">Make the board react to a gesture: a shake, a sound, covering the light sensor</p>
+<p class="row">Make the response feel like a tiny gesture back</p>
+</div>
+<aside>15:15.</aside>
+</section>
+<section id="show" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">RECAP</p>
+<h1 class="hero">Show and tell</h1>
+<p class="lede">What did you get working? What surprised you? One ritual you noticed.</p>
+<aside>15:45.</aside>
+</section>
+<section class="slide" id="wednesday">
+<p class="kick">NEXT TIME</p>
+<h2 class="title">Wednesday</h2>
+<div class="rows">
+<p class="row">Electronics basics: buttons, knobs, buzzer, servo, NeoPixel ring</p>
+<p class="row">Choose your ritual and sketch the interaction</p>
+<p class="row">Bring your laptop and kit</p>
+</div>
+</section>
+</div>
+<div id="hud"><span id="count"></span> <span class="keys">← → navigate · N notes · F fullscreen · O overview</span></div>
+<div id="notes" hidden></div>
+<script src="viewer.js"></script>
+</body></html>
