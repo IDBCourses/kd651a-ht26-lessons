@@ -59,7 +59,7 @@
 <p class="kick">WORKED EXAMPLE · INPUT, PROCESS, OUTPUT</p>
 <h2 class="title">Break it down</h2>
 <div class="ipo">
-<div class="card"><h3>INPUT</h3><p class="q">What does it sense?</p><p class="hint fragment">The e-nose: 11 sensor readings of the coffee’s smell.</p></div>
+<div class="card"><h3>INPUT</h3><p class="q">What does it sense?</p><p class="hint fragment">The e-nose: 11 sensor readings of the coffee’s smell. The Nano senses your breath.</p></div>
 <!-- TODO: check that this matches how the example code really decides -->
 <div class="card"><h3>PROCESS</h3><p class="q">What does it decide?</p><p class="hint fragment">Is it still reading, or has the smell settled? Each reading becomes the colour of one LED.</p></div>
 <div class="card"><h3>OUTPUT</h3><p class="q">How does it respond?</p><p class="hint fragment">The ring pulses, settles into a portrait, then slowly fades.</p></div>
@@ -274,22 +274,35 @@ int button = digitalRead(3);  // LOW = pressed</pre>
 <p class="kick">FINDING HELP · COPILOT</p>
 <h2 class="title">Ask Copilot for a circuit</h2>
 <div class="rows">
-<p class="row">Say which board and which parts</p>
+<p class="row">Say which parts you have: it already knows your board</p>
 <p class="row">Ask for the wiring as a list: part → pin</p>
 <p class="row">Check every line against the pinout before you plug in</p>
 <p class="row">Monday’s tips still apply: small steps, describe the behaviour, watch for confident mistakes</p>
 </div>
-<aside>Your AGENTS.md already says which board you have. Keep it up to date with your wiring.</aside>
+<aside>Your AGENTS.md already tells Copilot which board you have. Keep it up to date with your wiring.</aside>
 </section>
 <section class="slide" id="good-prompt">
 <p class="kick">FINDING HELP · COPILOT</p>
 <h2 class="title">A good prompt</h2>
-<p class="prompt">“I have an Arduino Nano 33 BLE Sense Rev2. It runs on 3.3 V, so don’t use 5V or VIN. I want a piezo to beep once when I press a button. Give me the wiring as a list, part → pin. Then the shortest code to test it.”</p>
+<p class="prompt">“I want a piezo to beep once when I press a button. I have a piezo and a push button on my breadboard. Give me the wiring as a list, part → pin. Then the shortest code to test it.”</p>
 <div class="rows">
+<p class="row">It already knows your board from AGENTS.md: no need to repeat it</p>
 <p class="row fragment"><b>Then check:</b> is every pin on the pinout? Any 5V? USB unplugged?</p>
-<p class="row fragment"><b>Not:</b> “how do I connect a buzzer?” It will guess the board, and often guess 5 V.</p>
+<p class="row fragment"><b>Not:</b> “how do I connect a buzzer?” No parts, no behaviour, nothing to check.</p>
 </div>
 <aside>Run this prompt live, then check the answer against the pinout together.</aside>
+</section>
+<section class="slide" id="ring-demo">
+<p class="kick">FINDING HELP · LIVE DEMO</p>
+<h2 class="title">Demo: add the ring to the coffee</h2>
+<div class="rows">
+<p class="row">Start: it already works with the built-in LED</p>
+<p class="row fragment">Find help: tutorial, then a prompt for the ring</p>
+<p class="row fragment">Check the wiring against the pinout, then plug in</p>
+<p class="row fragment">Light one LED, then one LED per sensor</p>
+<p class="row fragment">Then: pulse, settle into the portrait, fade</p>
+</div>
+<aside>Live demo of the NeoPixel part of Wake Up and Smell the Coffee. Show it on the built-in LED first, then move to the ring one small step at a time, testing after each prompt. Keep brightness around 50.</aside>
 </section>
 <section id="outputs" class="slide band">
 <div class="beam1"></div>
