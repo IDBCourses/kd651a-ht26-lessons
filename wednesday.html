@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny Rituals – Wednesday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="deck.css"><link rel="stylesheet" href="viewer.css">
+</head><body>
+<div id="stage">
+<section id="cover" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">EXPLORATIONS IN DESIGN AND TECHNOLOGY · WORKSHOP 4</p>
+<h1 class="hero">Tiny rituals</h1>
+<p class="lede">Basic electronics · Wednesday: inputs and outputs</p>
+<aside>Welcome back. Today: from code on a screen to things you can touch, hear and see.</aside>
+</section>
+<section class="slide" id="today">
+<p class="kick">TINY RITUALS · TODAY</p>
+<h2 class="title">Today</h2>
+<div class="rows">
+<p class="row">10:00 Ritual check-in · worked example</p>
+<p class="row">10:35 Meet the board · first circuit · inputs</p>
+<div class="shade"><p class="shtext">12:00 Lunch</p><p class="tag">LUNCH</p></div>
+<p class="row">13:00 Finding help · outputs at your desk</p>
+<p class="row">14:15 Choose your ritual · first prototype</p>
+<p class="row">15:45 Wrap-up</p>
+</div>
+<aside>Today builds on Monday: input, process, output; variables; conditionals; loops; setup() and loop().</aside>
+</section>
+<section class="slide" id="checkin">
+<p class="kick">TINY RITUALS · CHECK-IN</p>
+<h2 class="title">One ritual you noticed</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Since Monday, what small ritual did you notice?</p>
+<p class="row">When does it happen? Which objects and gestures are part of it?</p>
+<p class="row">30 seconds each</p>
+</div>
+<img class="side" src="assets/e107ca873ba14463b84e174ae4214597.png" alt="Sketch of a person lighting a candle on a table with a match">
+</div>
+<aside>10:00. Round the room, about 22 × 30 s. Note a few on the whiteboard: they come back at 14:15.</aside>
+</section>
+<section class="slide" id="example">
+<p class="kick">WORKED EXAMPLE</p>
+<h2 class="title">Wake up and smell the coffee</h2>
+<div class="split">
+<div class="rows">
+<p class="row">A morning ritual: smell freshly ground coffee before you brew it</p>
+<p class="row">An e-nose smells it too</p>
+<p class="row">A NeoPixel ring paints today’s smell portrait</p>
+<!-- TODO: replace REPO LINK HERE with the link to the example's repo -->
+<p class="row">Code: <span class="code">REPO LINK HERE</span></p>
+</div>
+<!-- TODO: replace this placeholder with a photo of the prototype -->
+<div class="ph"><p class="phtext">PHOTO OF THE PROTOTYPE HERE</p></div>
+</div>
+<aside>10:15. Same example as Monday, now as a real object. Show it working if you have it with you.</aside>
+</section>
+<section class="slide" id="example-ipo">
+<p class="kick">WORKED EXAMPLE · INPUT, PROCESS, OUTPUT</p>
+<h2 class="title">Break it down</h2>
+<div class="ipo">
+<div class="card"><h3>INPUT</h3><p class="q">What does it sense?</p><p class="hint fragment">The e-nose: 11 sensor readings of the coffee’s smell.</p></div>
+<!-- TODO: check that this matches how the example code really decides -->
+<div class="card"><h3>PROCESS</h3><p class="q">What does it decide?</p><p class="hint fragment">Is it still reading, or has the smell settled? Each reading becomes the colour of one LED.</p></div>
+<div class="card"><h3>OUTPUT</h3><p class="q">How does it respond?</p><p class="hint fragment">The ring pulses, settles into a portrait, then slowly fades.</p></div>
+</div>
+<div class="rows">
+<p class="row"><b>Concepts you know:</b> variables hold the readings · a conditional: still reading or settled? · loop() keeps sniffing</p>
+</div>
+<aside>Ask the room for each box before revealing. Point out it is the same shape as Monday’s alien exercise.</aside>
+</section>
+<section class="slide" id="example-time">
+<p class="kick">WORKED EXAMPLE · OVER TIME</p>
+<h2 class="title">A ritual has a shape in time</h2>
+<img class="wide" src="assets/2816c3e9a6bf687cad4b97e5a47da295.png" alt="Sketch: three NeoPixel rings in a row. The first glows pink with pulsing rings around it: pulses while reading. The second has twelve LEDs in different colours: settles into a portrait. The third shows the same colours very pale: slowly fades.">
+<p class="row">11 LEDs for the sensors, 1 for the overall smell. The fade mirrors the fading aroma.</p>
+<aside>A 12-LED ring: 11 sensors plus one overall indicator. The ending matters as much as the start. Ask: how does your ritual end?</aside>
+</section>
+<section id="board-section" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">ELECTRONICS</p>
+<h1 class="hero">Meet the board</h1>
+<p class="lede">How to use it, and how not to break it</p>
+<aside>10:35.</aside>
+</section>
+<section class="slide" id="pinout">
+<p class="kick">MEET THE BOARD · THE PINOUT</p>
+<h2 class="title">Find the pinout</h2>
+<div class="split">
+<div class="rows">
+<p class="row">The pinout is the map: which pin is where, and what it can do</p>
+<p class="row"><a href="https://docs.arduino.cc/resources/pinouts/ABX00031-full-pinout.pdf">Rev1 pinout (PDF)</a> · <a href="https://docs.arduino.cc/resources/pinouts/ABX00069-full-pinout.pdf">Rev2 pinout (PDF)</a></p>
+<p class="row">Not sure which you have? <span class="code">env:boardcheck</span> tells you</p>
+<p class="row">Keep it open whenever you wire</p>
+</div>
+<img class="side" src="assets/0d2d1d1cd98150b95b2dc14968020c15.png" alt="Simplified sketch of the Nano 33 BLE Sense seen from above: USB connector at the top, a row of pins down each long side, a chip in the middle">
+</div>
+<aside>Open the PDF for your revision on screen and zoom in. The sketch is simplified: for real pin positions, always use the PDF.</aside>
+</section>
+<section class="slide" id="pins">
+<p class="kick">MEET THE BOARD · PIN NAMES</p>
+<h2 class="title">Which pin is which?</h2>
+<div class="rows">
+<p class="row"><span class="code">D2, D3 …</span> digital pins</p>
+<p class="row"><span class="code">A0, A1 …</span> analog pins</p>
+<p class="row"><span class="code">3.3V</span> power for your parts</p>
+<p class="row"><span class="code">GND</span> ground: every circuit goes back here</p>
+</div>
+<aside>Find each one on the pinout together. In code, D2 is just 2; analog pins keep their name: A0. Digital vs analog comes properly at 11:20.</aside>
+</section>
+<section class="slide" id="dont-break">
+<p class="kick">MEET THE BOARD · SAFETY</p>
+<h2 class="title">How not to break it</h2>
+<div class="rows">
+<p class="row">The board is 3.3 V only</p>
+<p class="row"><b>Never use 5V or VIN on the breadboard</b></p>
+<p class="row">Unplug USB while you rewire</p>
+<p class="row">No bare wires touching each other</p>
+<p class="row">Check your wiring against the pinout, then plug in</p>
+</div>
+<aside>The pins cannot take 5 V. A wrong wire to 5V or VIN can damage the board. If something gets hot or smells: unplug straight away.</aside>
+</section>
+<section id="first-circuit" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">FIRST CIRCUIT</p>
+<h1 class="hero">Blink an LED</h1>
+<p class="lede">Your first output that lives off the board</p>
+<aside>10:55.</aside>
+</section>
+<section class="slide" id="breadboard">
+<p class="kick">FIRST CIRCUIT · THE BREADBOARD</p>
+<h2 class="title">Which holes are connected?</h2>
+<img class="wide" src="assets/ed684ec395c5259c44dbea725003d40f.png" alt="Sketch of a breadboard. Each column of five holes is connected; the gap in the middle separates the top and bottom halves. The plus and minus rails along the edges are connected along their whole length.">
+<p class="row">Plug the board’s 3.3V into a + rail and GND into a − rail</p>
+<aside>Push a jumper into a column and show what is connected. TODO: check the kit breadboards. On some long breadboards the rails are split in the middle.</aside>
+</section>
+<section class="slide" id="led-wiring">
+<p class="kick">FIRST CIRCUIT · WIRING</p>
+<h2 class="title">Wire the LED</h2>
+<img class="wide" src="assets/baa39f09dfe2945800d2d3f5728fede2.png" alt="Wiring sketch: from pin D2 a wire goes through a resistor to the LED’s long leg. The LED’s short leg goes back to GND. Arrows show one complete loop from the pin through the resistor and LED back to GND.">
+<p class="row">A complete loop back to GND · long leg towards the pin · always a resistor</p>
+<!-- TODO: confirm the resistor value in the kit (for example 220 Ω) -->
+<aside>No loop, no light. The resistor protects the LED and the pin. Use the resistors from the kit (TODO: say which value). The LED only works one way round.</aside>
+</section>
+<section class="slide" id="blink">
+<p class="kick">FIRST CIRCUIT · CODE</p>
+<h2 class="title">Make it blink</h2>
+<div class="split">
+<pre class="codeblock">void setup() {
+  pinMode(2, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(2, HIGH);
+  delay(500);
+  digitalWrite(2, LOW);
+  delay(500);
+}</pre>
+<div class="rows">
+<p class="row"><span class="code">pinMode</span> this pin is an output</p>
+<p class="row"><span class="code">digitalWrite</span> HIGH = on, LOW = off</p>
+<p class="row"><span class="code">delay</span> wait, in milliseconds</p>
+<p class="row">Try: change the numbers in delay()</p>
+</div>
+</div>
+<aside>Ready-made commands: you use them, you don’t need to know how they work inside. Point to setup() runs once, loop() repeats.</aside>
+</section>
+<section class="slide" id="not-blinking">
+<p class="kick">FIRST CIRCUIT · DEBUGGING</p>
+<h2 class="title">Not blinking?</h2>
+<div class="rows">
+<p class="row">Unplug USB first</p>
+<p class="row">Is the LED the right way round? Long leg towards the pin</p>
+<p class="row">Do the parts share a column? Does the loop reach GND?</p>
+<p class="row">Is the wire on the same pin as the code: D2 and 2?</p>
+</div>
+<aside>Work in pairs: check each other’s wiring against the sketch.</aside>
+</section>
+<section id="inputs" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">INPUTS</p>
+<h1 class="hero">A button and a knob</h1>
+<p class="lede">Two ways for a person to tell the object something</p>
+<aside>11:20.</aside>
+</section>
+<section class="slide" id="digital-analog">
+<p class="kick">INPUTS · DIGITAL AND ANALOG</p>
+<h2 class="title">Digital and analog</h2>
+<div class="steps">
+<div class="card"><h3>DIGITAL</h3><p class="q">Two states: on or off, HIGH or LOW</p><p class="check">Like a light switch. Example: a button.</p></div>
+<div class="card"><h3>ANALOG</h3><p class="q">A range of values, here about 0 to 1023</p><p class="check">Like a dimmer. Example: a knob (potentiometer).</p></div>
+</div>
+<div class="rows">
+<p class="row">Digital: any D pin · Analog in: an A pin</p>
+</div>
+<aside>Ask for everyday examples of each: door open/closed vs. how far it is open.</aside>
+</section>
+<section class="slide" id="button">
+<p class="kick">INPUTS · BUTTON</p>
+<h2 class="title">Button: an on–off signal</h2>
+<div class="split">
+<div class="rows">
+<p class="row">One leg to D3, the diagonal leg to GND</p>
+<p class="row">INPUT_PULLUP: no extra resistor needed</p>
+<p class="row">Reads LOW when pressed, HIGH when not</p>
+<pre class="codeblock">pinMode(3, INPUT_PULLUP);     // in setup()
+int button = digitalRead(3);  // LOW = pressed</pre>
+</div>
+<img class="side" src="assets/6039e7694c8901ab421dbff2512c95a8.png" alt="Wiring sketch: a push button with four legs. One leg is wired to pin D3, the diagonally opposite leg to GND. Pressed reads LOW.">
+</div>
+<aside>Pressed = LOW feels backwards: the pin is pulled up to HIGH, and pressing connects it to GND. Diagonal legs always sit on opposite sides of the switch. Store the reading in a variable, then your code can decide what to do with it.</aside>
+</section>
+<section class="slide" id="pot">
+<p class="kick">INPUTS · POTENTIOMETER</p>
+<h2 class="title">Knob: a value you store</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Outer legs to 3.3V and GND</p>
+<p class="row">Middle leg to an analog pin, e.g. A0</p>
+<p class="row">analogRead gives a number, about 0–1023</p>
+<pre class="codeblock">int knob = analogRead(A0);  // 0 … 1023</pre>
+</div>
+<img class="side" src="assets/b869912da6c715e0492574d2ee99313a.png" alt="Wiring sketch: a potentiometer with three legs. The outer legs go to 3.3V and GND, the middle leg to A0.">
+</div>
+<aside>The variable knob remembers the value until the next time round loop(). Print it to the Serial Monitor and turn the knob end to end.</aside>
+</section>
+<section class="slide" id="inputs-try">
+<p class="kick">INPUTS · YOUR TURN</p>
+<h2 class="title">Try this</h2>
+<div class="rows">
+<p class="row">Button: the LED is on while you press</p>
+<p class="row">Knob: print its value. What numbers do you see at each end?</p>
+<p class="row">Both: the knob sets how fast the LED blinks</p>
+</div>
+<p class="label">FOR EACH ONE</p>
+<div class="chips">
+<p class="chip">Plan it: input, process, output</p>
+<p class="chip">Build in small steps</p>
+<p class="chip">Print to check</p>
+</div>
+<aside>Until lunch. Hint for the last one: the knob value goes into a variable, and the variable goes into delay().</aside>
+</section>
+<section class="slide" id="lunch">
+<p class="kick">LUNCH</p>
+<h2 class="title">Lunch, back at 13:00</h2>
+<div class="rows">
+<p class="row">Unplug USB</p>
+<p class="row">Leave your circuit on the desk as it is</p>
+</div>
+</section>
+<section id="help" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">FINDING HELP</p>
+<h1 class="hero">Finding help</h1>
+<p class="lede">Live demo: make the piezo beep</p>
+<aside>13:00. Live demo with the piezo: search a tutorial, then ask Copilot, then check both against the pinout.</aside>
+</section>
+<section class="slide" id="tutorials">
+<p class="kick">FINDING HELP · TUTORIALS</p>
+<h2 class="title">Online tutorials</h2>
+<div class="rows">
+<p class="row">Most are written for other boards, often the Arduino Uno</p>
+<p class="row">Match their pin names to our pinout</p>
+<p class="row"><b>Uses 5V? Don’t use it as it is</b></p>
+<p class="row">Take the idea, the parts and the few lines of code</p>
+</div>
+<aside>Search “arduino piezo tone” live. Find where the tutorial uses 5V and show how to move it to 3.3V or skip the tutorial.</aside>
+</section>
+<section class="slide" id="copilot">
+<p class="kick">FINDING HELP · COPILOT</p>
+<h2 class="title">Ask Copilot for a circuit</h2>
+<div class="rows">
+<p class="row">Say which board and which parts</p>
+<p class="row">Ask for the wiring as a list: part → pin</p>
+<p class="row">Check every line against the pinout before you plug in</p>
+<p class="row">Monday’s tips still apply: small steps, describe the behaviour, watch for confident mistakes</p>
+</div>
+<aside>Your AGENTS.md already says which board you have. Keep it up to date with your wiring.</aside>
+</section>
+<section class="slide" id="good-prompt">
+<p class="kick">FINDING HELP · COPILOT</p>
+<h2 class="title">A good prompt</h2>
+<p class="prompt">“I have an Arduino Nano 33 BLE Sense Rev2. It runs on 3.3 V, so don’t use 5V or VIN. I want a piezo to beep once when I press a button. Give me the wiring as a list, part → pin. Then the shortest code to test it.”</p>
+<div class="rows">
+<p class="row fragment"><b>Then check:</b> is every pin on the pinout? Any 5V? USB unplugged?</p>
+<p class="row fragment"><b>Not:</b> “how do I connect a buzzer?” It will guess the board, and often guess 5 V.</p>
+</div>
+<aside>Run this prompt live, then check the answer against the pinout together.</aside>
+</section>
+<section id="outputs" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">OUTPUTS</p>
+<h1 class="hero">Outputs at your desk</h1>
+<p class="lede">Piezo, servo, NeoPixel ring. Everyone has every part.</p>
+<aside>13:30. No stations: work through them at your own desk, in any order. About 15 minutes each.</aside>
+</section>
+<section class="slide" id="piezo">
+<p class="kick">OUTPUTS · 1 OF 3</p>
+<h2 class="title">Piezo: sound</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Plays a pitch for a length of time</p>
+<p class="row">One leg to D5, the other to GND</p>
+<pre class="codeblock">tone(5, 440, 200);  // pin, pitch (Hz), length (ms)</pre>
+<p class="label">TRY THIS</p>
+<p class="row">Play a two-note “good morning” when you press the button</p>
+</div>
+<img class="side" src="assets/99fcc6c1642cc25501ae3f5bae171a57.png" alt="Wiring sketch: a round piezo with one leg to D5 and the other to GND, with sound waves">
+</div>
+<!-- TODO: check the kit piezo is a passive piezo (tone() needs passive) and whether it has a marked + leg -->
+<aside>440 Hz is the note A. Higher number, higher note. TODO: check whether the kit piezo has a + leg that must go to D5.</aside>
+</section>
+<section class="slide" id="servo">
+<p class="kick">OUTPUTS · 2 OF 3</p>
+<h2 class="title">Servo: movement</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Turns its arm to an angle, 0–180°</p>
+<p class="row">Brown to GND, red to 3.3V, orange to D9</p>
+<pre class="codeblock">Servo arm;       // needs #include &lt;Servo.h&gt;
+arm.attach(9);   // in setup()
+arm.write(90);   // angle in degrees</pre>
+<p class="label">TRY THIS</p>
+<p class="row">Let the knob set the angle</p>
+</div>
+<img class="side" src="assets/5c2f66bf74698b2297be7d5f2f3c8721.png" alt="Wiring sketch: a micro servo with three wires: brown to GND, red to 3.3V, orange to D9. An arrow shows the arm turning.">
+</div>
+<!-- TODO: micro servos (e.g. SG90) are usually rated around 4.8–6 V. Check the kit servo works reliably from 3.3V, and that it doesn't reset the board when it moves. Also confirm the wire colours of the kit servo. -->
+<aside>The knob gives 0–1023, the servo wants 0–180: ask Copilot how to convert one range to the other. TODO: check servo power at 3.3 V and wire colours for the kit servo.</aside>
+</section>
+<section class="slide" id="neopixel">
+<p class="kick">OUTPUTS · 3 OF 3</p>
+<h2 class="title">NeoPixel ring: light</h2>
+<div class="split">
+<div class="rows">
+<p class="row">Colour LEDs you set one by one</p>
+<p class="row">IN to D6, + to 3.3V, − to GND</p>
+<pre class="codeblock">Adafruit_NeoPixel ring(12, 6);  // LEDs, pin
+ring.begin();                   // in setup()
+ring.setBrightness(50);         // of 255
+ring.setPixelColor(0, ring.Color(255, 120, 0));
+ring.show();                    // now it lights up</pre>
+<p class="label">TRY THIS</p>
+<p class="row">Fill the ring as you turn the knob</p>
+</div>
+<img class="side" src="assets/13817a60bddf4e23f222bdfbd6d49703.png" alt="Wiring sketch: a NeoPixel ring with three connections: IN to D6, plus to 3.3V, minus to GND">
+</div>
+<!-- TODO: confirm LED count of the kit ring, the pad labels on it (IN/DIN, PWR/5V, GND), and that it runs from 3.3V. Confirm whether the starter workspace already includes the Adafruit NeoPixel library. -->
+<aside>Library: Adafruit NeoPixel. Count the LEDs on your ring and use that number when you set it up. Keep brightness around 50: brighter draws more power and is blinding. The pad on the ring may be labelled 5V: wire it to the board’s 3.3V anyway.</aside>
+</section>
+<section id="your-ritual" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">YOUR RITUAL</p>
+<h1 class="hero">Choose your ritual</h1>
+<p class="lede">Sketch it before you build it</p>
+<aside>14:15. Bring back the rituals from the morning check-in.</aside>
+</section>
+<section class="slide" id="sketch-ritual">
+<p class="kick">YOUR RITUAL · SKETCH IT</p>
+<h2 class="title">Sketch your ritual</h2>
+<img class="wide" src="assets/d9e000646f3ca78db6842ea8e4ffc69c.png" alt="Storyboard sketch in four frames: a sunrise (it starts), a person reaching for a small object (the person does), the object glowing (the object responds), the object dim under a crescent moon (it ends)">
+<div class="chips">
+<p class="chip">What starts it?</p>
+<p class="chip">What does the person do?</p>
+<p class="chip">How does the object respond?</p>
+<p class="chip">How does it end?</p>
+</div>
+<aside>Four frames on paper. Stick figures are fine. About 15 minutes.</aside>
+</section>
+<section class="slide" id="ritual-ipo">
+<p class="kick">YOUR RITUAL · INPUT, PROCESS, OUTPUT</p>
+<h2 class="title">Now write it as input, process, output</h2>
+<div class="ipo">
+<div class="card"><h3>INPUT</h3><p class="q">What does the object sense?</p><p class="hint fragment">A press, a turn, a smell, a tilt…</p></div>
+<div class="card"><h3>PROCESS</h3><p class="q">What does it remember or decide?</p><p class="hint fragment">A variable, a conditional, a loop.</p></div>
+<div class="card"><h3>OUTPUT</h3><p class="q">How does it respond?</p><p class="hint fragment">A sound, a movement, a light.</p></div>
+</div>
+<div class="rows">
+<p class="row">One sentence per box. Paper first, code later.</p>
+</div>
+<aside>Check: does the end of the ritual show up somewhere? Often it is in the process: a timer, a fade, a count.</aside>
+</section>
+<section class="slide" id="prototype">
+<p class="kick">YOUR RITUAL · FIRST PROTOTYPE</p>
+<h2 class="title">First prototype: one input, one output</h2>
+<div class="rows">
+<p class="row">Pick the one input and one output that matter most</p>
+<p class="row">Wire one part, test it, then the next</p>
+<p class="row">Get the input printing first, then connect the output</p>
+<p class="row">Stuck? Pinout, Copilot, your neighbour, then us</p>
+</div>
+<aside>14:45. Walk around. Ask each student: what is your input, what is your output?</aside>
+</section>
+<section id="wrap" class="slide band">
+<div class="beam1"></div>
+<div class="beam2"></div>
+<p class="bkick">WRAP-UP</p>
+<h1 class="hero">Your ritual in one sentence</h1>
+<p class="lede">When ___, the person ___, and the object ___.</p>
+<aside>15:45. Go round the room. One sentence each.</aside>
+</section>
+<section class="slide" id="thursday">
+<p class="kick">NEXT TIME</p>
+<h2 class="title">Thursday: studio day</h2>
+<div class="rows">
+<p class="row">Write down your first step for tomorrow morning</p>
+<p class="row">Something you can test in the first hour</p>
+<p class="row">Bring your laptop, kit and sketch</p>
+</div>
+<aside>Before leaving: unplug USB, keep your circuit if you can.</aside>
+</section>
+</div>
+<div id="hud"><span id="count"></span> <span class="keys">← → navigate · N notes · F fullscreen · O overview</span></div>
+<div id="notes" hidden></div>
+<script src="viewer.js"></script>
+</body></html>
